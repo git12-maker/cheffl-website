@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cheffl Website
+
+Marketing website for Cheffl - Premium AI Recipe Generation app.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Font:** Inter (matching Flutter app)
+- **Deployment:** Vercel
+
+## Design System
+
+This website uses the same design tokens as the Flutter app:
+
+- **Primary Color:** `#1B4D3E` (Forest Green)
+- **Accent Color:** `#D4A574` (Warm Gold)
+- **Typography:** Inter font family
+- **Style:** Minimalist, premium, Spotify/Apple inspired
+- **Dark Mode:** Supported via CSS variables
 
 ## Getting Started
 
-First, run the development server:
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+### Lint
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+cheffl-website/
+├── app/
+│   ├── layout.tsx      # Root layout with metadata
+│   ├── page.tsx        # Home page
+│   └── globals.css      # Design tokens and global styles
+├── components/
+│   ├── Hero.tsx         # Hero section
+│   ├── Features.tsx     # Features showcase
+│   ├── DownloadSection.tsx  # App download buttons
+│   └── Footer.tsx       # Footer component
+└── public/              # Static assets
+```
 
-## Deploy on Vercel
+## Deployment to Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push code to GitHub
+2. Import project in Vercel dashboard
+3. Vercel will auto-detect Next.js and configure build settings
+4. Deploy!
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The website will automatically deploy on every push to the main branch.
+
+## Design Token Sync
+
+Design tokens are manually synced with the Flutter app. When updating colors or design values:
+
+1. Update `app/globals.css` with new design tokens
+2. Update the Flutter app's `lib/core/constants/colors.dart` with the same values
+3. Keep both projects in sync for consistent branding
+
+## Features
+
+- ✅ Responsive design (mobile, tablet, desktop)
+- ✅ Dark mode support
+- ✅ Smooth animations and transitions
+- ✅ SEO optimized
+- ✅ App Store and Google Play download links
+- ✅ Premium, minimalist design matching the app
+
+## Links
+
+- **App Store:** [Coming Soon]
+- **Google Play:** [Coming Soon]
+
+## License
+
+Private - All rights reserved.
